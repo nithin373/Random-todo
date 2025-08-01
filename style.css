@@ -1,0 +1,22 @@
+*{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.login-board{
+    margin-left: 18%;
+    padding: 15px;
+}
+.Randomtodo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+    
+}
+#clickbtn{
+    margin-left: 45%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+footer a:hover {
+      text-decoration: underline;
+    }
+    

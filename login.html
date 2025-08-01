@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>random</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div style="background-image: url('https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg?cs=srgb&dl=pexels-bri-schneiter-28802-346529.jpg&fm=jpg'); height: 100vh; background-size: cover;" class="w-100 d-flex justify-content-center align-items-center bg-light">
+        <div class="card shadow w-75  bg-dark bg-opacity-50">
+            <div class="col-lg-7 login-board">
+                <h3 class="mb-3 text-center text-light">Welcome to Login Page</h3>
+                <h5 class="mb-3 text-center text-info">Sign in to your Account</h5>
+                <form>
+                    <div class="form-floating mb-3 p-3 text-center ms-5">
+                        <input type="text" class="form-control" id="usernameInput" placeholder="Username">
+                        <label for="usernameInput">Username</label>
+                    </div>
+                     <div class="form-floating mb-3 p-3 text-center ms-5">
+                        <input type="text" class="form-control" id="pswdInput" placeholder="Password">
+                        <label for="pswdInput">password</label>
+                    </div>
+                    <div class="text-center p-2">
+                        <input onclick="login()" type="button" class="btn btn-success " value="login">
+                    </div>
+                </form>
+            </div>
+           
+
+           
+
+           
+        </div>
+    </div>
+</body>
+<script src="./main.js"></script>
+</html>
